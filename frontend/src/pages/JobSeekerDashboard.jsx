@@ -28,7 +28,7 @@ function JobSeekerDashboard() {
                 }
 
                 const response = await fetch(
-                    "http://localhost:5000/api/applications/my-applications",
+                    "http://https://job-portal-backend-g8u9.onrender.com/api/applications/my-applications",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -97,7 +97,7 @@ function JobSeekerDashboard() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/applications/${applicationId}/resume`,
+                `http://https://job-portal-backend-g8u9.onrender.com/api/applications/${applicationId}/resume`,
                 {
                     method: "PATCH",
                     headers: {

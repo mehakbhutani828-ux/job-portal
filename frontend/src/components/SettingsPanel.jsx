@@ -38,7 +38,7 @@ function SettingsPanel() {
                     throw new Error("Please log in to view account settings.");
                 }
 
-                const response = await fetch("http://https://job-portal-backend-g8u9.onrender.com/api/auth/settings", {
+                const response = await fetch("https://://job-portal-backend-g8u9.onrender.com/api/auth/settings", {
                     headers: {
                         Authorization: `Bearer ${token}`
                     }
@@ -108,7 +108,7 @@ function SettingsPanel() {
 
         setSavingAccount(true);
         try {
-            const response = await fetch("http://https://job-portal-backend-g8u9.onrender.com/api/auth/settings", {
+            const response = await fetch("https://://job-portal-backend-g8u9.onrender.com/api/auth/settings", {
                 method: "PATCH",
                 headers: {
                     "Content-Type": "application/json",
@@ -175,7 +175,7 @@ function SettingsPanel() {
 
         setChangingPassword(true);
         try {
-            const response = await fetch("http://https://job-portal-backend-g8u9.onrender.com/api/auth/change-password", {
+            const response = await fetch("https://://job-portal-backend-g8u9.onrender.com/api/auth/change-password", {
                 method: "PATCH",
                 headers: {
                     "Content-Type": "application/json",
@@ -230,7 +230,7 @@ function SettingsPanel() {
 
         setSavingSettings(true);
         try {
-            const response = await fetch("http://https://job-portal-backend-g8u9.onrender.com/api/auth/settings", {
+            const response = await fetch("https://://job-portal-backend-g8u9.onrender.com/api/auth/settings", {
                 method: "PATCH",
                 headers: {
                     "Content-Type": "application/json",

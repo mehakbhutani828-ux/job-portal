@@ -24,7 +24,7 @@ function JobDetails() {
 
         const fetchJob = async () => {
             try {
-                const response = await fetch(`http://https://job-portal-backend-g8u9.onrender.com/api/jobs/${id}`);
+                const response = await fetch(`https://://job-portal-backend-g8u9.onrender.com/api/jobs/${id}`);
                 const data = await response.json();
 
                 if (response.status === 404) {

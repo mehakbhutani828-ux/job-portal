@@ -53,7 +53,7 @@ function ApplyJob() {
         setLoading(true);
 
         try {
-            const response = await fetch("http://https://job-portal-backend-g8u9.onrender.com/api/applications", {
+            const response = await fetch("https://://job-portal-backend-g8u9.onrender.com/api/applications", {
                 method: "POST",
                 headers: {
                     Authorization: `Bearer ${token}`

@@ -21,7 +21,7 @@ function Login() {
 
         try {
             const response = await fetch(
-                "http://https://job-portal-backend-g8u9.onrender.com/api/auth/login",
+                "https://://job-portal-backend-g8u9.onrender.com/api/auth/login",
                 {
                     method: "POST",
                     headers: {

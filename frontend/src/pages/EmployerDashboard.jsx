@@ -16,7 +16,7 @@ const fetchEmployerJobs = async () => {
         throw new Error("Please log in to view your jobs.");
     }
 
-    const response = await fetch("https://://job-portal-backend-g8u9.onrender.com/api/jobs/my-jobs", {
+    const response = await fetch("https://job-portal-backend-g8u9.onrender.com/api/jobs/my-jobs", {
         headers: {
             Authorization: `Bearer ${token}`
         }
@@ -110,7 +110,7 @@ function EmployerDashboard() {
                 }
 
                 const response = await fetch(
-                    "https://://job-portal-backend-g8u9.onrender.com/api/applications/employer",
+                    "https://job-portal-backend-g8u9.onrender.com/api/applications/employer",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -165,7 +165,7 @@ function EmployerDashboard() {
                 }
 
                 const response = await fetch(
-                    "https://://job-portal-backend-g8u9.onrender.com/api/auth/company-profile",
+                    "https://job-portal-backend-g8u9.onrender.com/api/auth/company-profile",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -249,7 +249,7 @@ function EmployerDashboard() {
 
         try {
             const response = await fetch(
-                `https://://job-portal-backend-g8u9.onrender.com/api/applications/${applicationId}/status`,
+                `https://job-portal-backend-g8u9.onrender.com/api/applications/${applicationId}/status`,
                 {
                     method: "PATCH",
                     headers: {
@@ -300,7 +300,7 @@ function EmployerDashboard() {
 
         try {
             const response = await fetch(
-                `https://://job-portal-backend-g8u9.onrender.com/api/applications/${application._id}/resume${download ? "?download=1" : ""}`,
+                `https://job-portal-backend-g8u9.onrender.com/api/applications/${application._id}/resume${download ? "?download=1" : ""}`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -413,7 +413,7 @@ function EmployerDashboard() {
 
         try {
             const response = await fetch(
-                `https://://job-portal-backend-g8u9.onrender.com/api/jobs/${editingJob._id}`,
+                `https://job-portal-backend-g8u9.onrender.com/api/jobs/${editingJob._id}`,
                 {
                     method: "PUT",
                     headers: {
@@ -460,7 +460,7 @@ function EmployerDashboard() {
 
         try {
             const response = await fetch(
-                `https://://job-portal-backend-g8u9.onrender.com/api/jobs/${job._id}`,
+                `https://job-portal-backend-g8u9.onrender.com/api/jobs/${job._id}`,
                 {
                     method: "PUT",
                     headers: {
@@ -517,7 +517,7 @@ function EmployerDashboard() {
 
         try {
             const response = await fetch(
-                `https://://job-portal-backend-g8u9.onrender.com/api/jobs/${job._id}`,
+                `https://job-portal-backend-g8u9.onrender.com/api/jobs/${job._id}`,
                 {
                     method: "DELETE",
                     headers: {
@@ -587,7 +587,7 @@ function EmployerDashboard() {
 
         try {
             const response = await fetch(
-                "https://://job-portal-backend-g8u9.onrender.com/api/auth/company-profile",
+                "https://job-portal-backend-g8u9.onrender.com/api/auth/company-profile",
                 {
                     method: "PUT",
                     headers: {

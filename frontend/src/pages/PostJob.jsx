@@ -74,7 +74,7 @@ function PostJob() {
         setIsSubmitting(true);
 
         try {
-            const response = await fetch("https://://job-portal-backend-g8u9.onrender.com/api/jobs", {
+            const response = await fetch("https://job-portal-backend-g8u9.onrender.com/api/jobs", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
